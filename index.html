@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10091d">
+<title>VOID ROMANIA — Regulament Staff</title>
+<style>
+:root{--bg:#0b0712;--panel:rgba(25,15,42,.78);--purple:#a855f7;--lav:#d8b4fe;--text:#f5efff;--muted:#b7a8c9;--line:rgba(192,132,252,.2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#45206b 0%,#180d2a 36%,#090610 78%);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.nav{position:relative;z-index:6;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,6vw,90px);border-bottom:1px solid var(--line);background:rgba(8,5,14,.45);backdrop-filter:blur(14px)}
+.brand{font-weight:900;letter-spacing:.22em;font-size:15px}.brand span{color:var(--purple)}
+.nav small{color:var(--muted);letter-spacing:.16em;font-size:10px}
+.hero{position:relative;z-index:2;text-align:center;padding:92px 20px 55px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid var(--line);border-radius:99px;background:rgba(168,85,247,.09);color:var(--lav);font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.dot{width:6px;height:6px;background:#c084fc;border-radius:50%;box-shadow:0 0 14px #c084fc}
+h1{font-size:clamp(42px,8vw,82px);line-height:.98;margin:24px 0 16px;letter-spacing:.08em;font-weight:950;text-shadow:0 0 38px rgba(168,85,247,.32)}
+h1 span{color:#c084fc}
+.subtitle{color:var(--muted);max-width:620px;margin:0 auto;font-size:15px;line-height:1.8}
+.ruleline{height:1px;width:90px;background:linear-gradient(90deg,transparent,#c084fc,transparent);margin:30px auto}
+.wrap{position:relative;z-index:2;max-width:1050px;margin:0 auto;padding:0 20px 80px}
+.notice{border:1px solid rgba(192,132,252,.28);background:linear-gradient(135deg,rgba(88,28,135,.25),rgba(22,12,35,.75));border-radius:18px;padding:22px 24px;margin-bottom:24px;box-shadow:0 18px 55px rgba(0,0,0,.2)}
+.notice strong{color:#e9d5ff;letter-spacing:.08em;font-size:12px}.notice p{color:#c7b8d8;line-height:1.75;margin:9px 0 0;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:23px 24px;backdrop-filter:blur(12px);box-shadow:0 15px 40px rgba(0,0,0,.17);transition:.25s}
+.card:hover{transform:translateY(-3px);border-color:rgba(192,132,252,.48);box-shadow:0 18px 45px rgba(105,40,160,.13)}
+.card h2{display:flex;align-items:center;gap:12px;font-size:14px;letter-spacing:.09em;text-transform:uppercase;margin:0 0 16px;color:#ead8ff}
+.num{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:rgba(168,85,247,.16);border:1px solid rgba(192,132,252,.25);color:#d8b4fe;font-size:11px;font-weight:800;flex:none}
+ul{list-style:none;padding:0;margin:0}li{position:relative;padding:0 0 0 17px;margin:10px 0;color:#c9bdd6;font-size:13px;line-height:1.65}li:before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:#a855f7;box-shadow:0 0 9px #a855f7}
+.wide{grid-column:1/-1}
+.penalties{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.penalty{padding:14px;border:1px solid var(--line);border-radius:12px;background:rgba(168,85,247,.07)}
+.penalty b{display:block;color:#e9d5ff;font-size:11px;margin-bottom:6px;letter-spacing:.08em}.penalty span{font-size:12px;color:var(--muted);line-height:1.5}
+.footer{text-align:center;border-top:1px solid var(--line);padding:28px 20px 36px;color:#8f7da3;font-size:10px;letter-spacing:.2em}
+.footer b{color:#c084fc}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.penalties{grid-template-columns:repeat(2,1fr)}.hero{padding-top:70px}.nav small{display:none}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<header class="nav"><div class="brand">VOID <span>ROMANIA</span></div><small>FIVEM ROLEPLAY · STAFF DIVISION</small></header>
+<section class="hero">
+  <div class="eyebrow"><i class="dot"></i> Winter season · 2026</div>
+  <h1>STAFF <span>RULES</span></h1>
+  <p class="subtitle">Regulamentul oficial al echipei administrative Void Romania.<br>Respectul, corectitudinea și profesionalismul nu sunt opționale.</p>
+  <div class="ruleline"></div>
+</section>
+<main class="wrap">
+  <div class="notice"><strong>IMPORTANT — OBLIGATORIU PENTRU TOȚI MEMBRII STAFF</strong><p>Acceptarea unei funcții administrative presupune asumarea integrală a acestui regulament. Gradul nu oferă privilegii personale și nu exonerează pe nimeni de răspundere. Încălcările pot fi sancționate indiferent de vechime sau rang.</p></div>
+  <div class="grid">
+    <section class="card"><h2><span class="num">01</span> Principii generale</h2><ul>
+      <li>Toți membrii Staff respectă regulamentul serverului și procedurile interne.</li>
+      <li>Staff-ul trebuie să fie un exemplu de maturitate, calm și imparțialitate.</li>
+      <li>Este interzisă folosirea funcției pentru intimidare, răzbunare sau avantaje personale.</li>
+      <li>Nimeni nu este mai presus de regulament, indiferent de grad.</li>
+    </ul></section>
+    <section class="card"><h2><span class="num">02</span> Conduită și respect</h2><ul>
+      <li>Jignirile, amenințările, discriminarea și comportamentul toxic sunt interzise.</li>
+      <li>Conflictele personale nu trebuie să influențeze deciziile administrative.</li>
+      <li>Problemele interne se discută pe canalele Staff, nu în public.</li>
+      <li>Este interzisă discreditarea colegilor sau a conducerii în fața comunității.</li>
+    </ul></section>
+    <section class="card"><h2><span class="num">03</span> Activitate și absențe</h2><ul>
+      <li>Targetul standard este de minimum 10 ore de activitate reală pe săptămână.</li>
+      <li>Prezența AFK sau falsificarea activității nu se iau în calcul.</li>
+      <li>Absențele se anunță în prealabil, în secțiunea destinată acestora.</li>
+      <li>Inactivitatea nejustificată sau repetată poate duce la suspendare ori Remove.</li>
+    </ul></section>
+    <section class="card"><h2><span class="num">04</span> Tickete și reclamații</h2><ul>
+      <li>Fiecare ticket preluat trebuie analizat și soluționat cu seriozitate.</li>
+      <li>Deciziile se bazează pe dovezi clare, nu pe presupuneri sau zvonuri.</li>
+      <li>Nu soluționa un caz în care ești implicat direct sau ai conflict de interese.</li>
+      <li>Este interzisă închiderea nejustificată, ignorarea sau manipularea dovezilor.</li>
+    </ul></section>
+    <section class="card"><h2><span class="num">05</span> Comenzi administrative</h2><ul>
+      <li>Comenzile se folosesc exclusiv în scop administrativ și justificat.</li>
+      <li>Este interzis abuzul de noclip, spectate, teleport, revive, heal sau freeze.</li>
+      <li>Nu folosi informații obținute administrativ în Roleplay (metagaming).</li>
+      <li>Nu spawna și nu oferi bani, arme, vehicule sau obiecte pentru avantaje personale.</li>
+      <li>Abuzul grav de comenzi poate atrage Remove imediat.</li>
+    </ul></section>
+    <section class="card"><h2><span class="num">06</span> Sancționarea jucătorilor</h2><ul>
+      <li>Aplică sancțiunile conform regulamentului serverului și gravității faptei.</li>
+      <li>Orice sancțiune trebuie să aibă motiv concret și dovezi, unde este necesar.</li>
+      <li>Este interzisă sancționarea din răzbunare, antipatie sau presiune externă.</li>
+      <li>Erorile administrative se raportează și se corectează imediat.</li>
+    </ul></section>
+    <section class="card"><h2><span class="num">07</span> Imparțialitate</h2><ul>
+      <li>Favorizarea prietenilor, rudelor sau membrilor unei facțiuni este strict interzisă.</li>
+      <li>Nu oferi beneficii administrative fără justificare și autorizare.</li>
+      <li>Declară orice conflict de interese și solicită preluarea cazului de către alt coleg.</li>
+      <li>Funcția nu poate fi folosită pentru obținerea de bani, bunuri sau servicii.</li>
+    </ul></section>
+    <section class="card"><h2><span class="num">08</span> Confidențialitate</h2><ul>
+      <li>Conversațiile, logurile și informațiile interne sunt confidențiale.</li>
+      <li>Nu distribui dovezi sau date ale jucătorilor către persoane neautorizate.</li>
+      <li>Este interzisă falsificarea, ștergerea sau ascunderea intenționată a dovezilor.</li>
+      <li>Divulgarea gravă a informațiilor poate duce la Remove și Blacklist Staff.</li>
+    </ul></section>
+    <section class="card wide"><h2><span class="num">09</span> Ierarhie și disciplină</h2><ul>
+      <li>Respectă atribuțiile fiecărui grad și dispozițiile superiorilor, dacă sunt conforme regulamentelor.</li>
+      <li>Nu îți modifica singur gradul, permisiunile sau accesul la comenzile administrative.</li>
+      <li>Contestațiile se formulează civilizat, prin canalele interne stabilite.</li>
+      <li>Promovările, degradările și retragerile de grad sunt decise de conducerea autorizată.</li>
+    </ul></section>
+    <section class="card wide"><h2><span class="num">10</span> Sistem disciplinar</h2><p style="color:#b7a8c9;font-size:13px;line-height:1.7;margin:0">Sancțiunea se stabilește în funcție de gravitatea faptei, dovezi, istoricul disciplinar și impactul asupra comunității.</p>
+      <div class="penalties">
+        <div class="penalty"><b>NIVEL I</b><span>Avertisment verbal</span></div>
+        <div class="penalty"><b>NIVEL II</b><span>Warn Staff</span></div>
+        <div class="penalty"><b>NIVEL III</b><span>Suspendare / Degradare</span></div>
+        <div class="penalty"><b>NIVEL IV</b><span>Remove / Blacklist</span></div>
+      </div>
+      <p style="color:#b7a8c9;font-size:12px;line-height:1.7;margin:15px 0 0">Pentru abateri grave sau extrem de grave, conducerea poate aplica direct o sancțiune superioară, inclusiv Remove, fără parcurgerea etapelor intermediare.</p>
+    </section>
+    <section class="card wide"><h2><span class="num">11</span> Dispoziții finale</h2><ul>
+      <li>Acceptarea gradului Staff confirmă acceptarea prezentului regulament.</li>
+      <li>Conducerea poate actualiza regulamentul, iar modificările vor fi comunicate echipei.</li>
+      <li>Situațiile neprevăzute vor fi analizate de conducere, pe baza principiilor de corectitudine și proporționalitate.</li>
+    </ul></section>
+  </div>
+</main>
+<footer class="footer">VOID <b>ROMANIA</b> &nbsp;·&nbsp; INTEGRITATE / DISCIPLINĂ / PROFESIONALISM<br><br>© 2026 VOID ROMANIA — STAFF DIVISION</footer>
+<script>
+(() => {
+ const canvas=document.getElementById('snow'),ctx=canvas.getContext('2d');
+ let w,h,flakes=[];
+ const resize=()=>{w=canvas.width=innerWidth;h=canvas.height=innerHeight;flakes=Array.from({length:Math.min(170,Math.floor(w/7))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2.2+.5,s:Math.random()*1.1+.35,d:Math.random()*1.1-.55,a:Math.random()*.65+.2}))};
+ function draw(){ctx.clearRect(0,0,w,h);for(const f of flakes){ctx.beginPath();ctx.fillStyle=`rgba(255,255,255,${f.a})`;ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();f.y+=f.s;f.x+=f.d+Math.sin(f.y*.008)*.35;if(f.y>h+5){f.y=-5;f.x=Math.random()*w}if(f.x>w+5)f.x=-5;if(f.x< -5)f.x=w+5}requestAnimationFrame(draw)}
+ addEventListener('resize',resize);resize();draw();
+})();
+</script>
+</body></html>
